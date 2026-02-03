@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">classs</string>
+    <string name="m1">choose the mobile brand</string>
+    <string name="m2">choose the mobile model</string>
+    <string-array name="Mobile">
+        <item> iphone </item>
+        <item> realme </item>
+        <item> samsung</item>
+        <item> nokia </item>
+        <item> oneplus</item>
+        <item> vivo </item>
+        <item>motorola </item>
+        <item>pixel</item>
+        <item> iq07</item>
+        <item> lava</item>
+        <item> xiaomi</item>
+        <item> nothing</item>
+    </string-array>
+    <string-array name="sam">
+        <item>S24</item>
+        <item>s23</item>
+        <item>s25</item>
+    </string-array>
+    <string-array name="apple">
+        <item>16</item>
+        <item>15</item>
+        <item>14</item>
+    </string-array>
+    <string-array name="gen">
+        <item> general </item>
+    </string-array>
+</resources>
